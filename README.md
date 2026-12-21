@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0066-plus-one](https://github.com/jit7801/Leetcode/tree/master/0066-plus-one) |
 | [0258-add-digits](https://github.com/jit7801/Leetcode/tree/master/0258-add-digits) |
+| [2520-count-the-digits-that-divide-a-number](https://github.com/jit7801/Leetcode/tree/master/2520-count-the-digits-that-divide-a-number) |
 ## Two Pointers
 |  |
 | ------- |
